@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Loja Rock Acessível</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-dark text-light">
+  <header class="p-4 bg-black border-bottom border-danger">
+    <nav class="container d-flex justify-content-between align-items-center">
+      <h1 class="text-danger fw-bold">Rock Store</h1>
+      <ul class="nav">
+        <li class="nav-item"><a class="nav-link text-light" href="#produtos">Produtos</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="#sobre">Sobre</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container py-5">
+    <!-- Produtos -->
+    <section id="produtos" aria-labelledby="titulo-produtos">
+      <h2 id="titulo-produtos" class="text-danger mb-4">Produtos em Destaque</h2>
+      <div class="row g-4">
+        <article class="col-md-4">
+          <div class="card bg-black text-light h-100 border border-danger">
+            <img src="img/camiseta-rock.jpg" class="card-img-top" alt="Camiseta preta com estampa de banda de rock" />
+            <div class="card-body">
+              <h3 class="card-title">Camiseta Iron Maiden</h3>
+              <p class="card-text">100% algodão, confortável e estilosa para os fãs de metal.</p>
+              <p class="fw-bold">R$ 79,90</p>
+              <button class="btn btn-danger w-100">Adicionar ao carrinho</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="col-md-4">
+          <div class="card bg-black text-light h-100 border border-danger">
+            <img src="img/vinil.jpg" class="card-img-top" alt="Disco de vinil de rock clássico" />
+            <div class="card-body">
+              <h3 class="card-title">Vinil Led Zeppelin IV</h3>
+              <p class="card-text">Edição especial em vinil 180g para colecionadores.</p>
+              <p class="fw-bold">R$ 199,90</p>
+              <button class="btn btn-danger w-100">Adicionar ao carrinho</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="col-md-4">
+          <div class="card bg-black text-light h-100 border border-danger">
+            <img src="img/poster.jpg" class="card-img-top" alt="Pôster de show de rock com guitarra e luzes" />
+            <div class="card-body">
+              <h3 class="card-title">Pôster Rock Festival</h3>
+              <p class="card-text">Decorativo, ideal para quartos e estúdios de música.</p>
+              <p class="fw-bold">R$ 39,90</p>
+              <button class="btn btn-danger w-100">Adicionar ao carrinho</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="mt-5">
+      <h2 class="text-danger">Sobre a Rock Store</h2>
+      <p>
+        A Rock Store nasceu para oferecer produtos de qualidade para fãs de rock de todas as gerações.
+        Nosso objetivo é unir música, estilo e acessibilidade em uma experiência única de compra online.
+      </p>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="mt-5">
+      <h2 class="text-danger">Fale Conosco</h2>
+      <form class="row g-3" aria-label="Formulário de contato">
+        <div class="col-md-6">
+          <label for="nome" class="form-label">Nome</label>
+          <input type="text" class="form-control" id="nome" required />
+        </div>
+        <div class="col-md-6">
+          <label for="email" class="form-label">E-mail</label>
+          <input type="email" class="form-control" id="email" required />
+        </div>
+        <div class="col-12">
+          <label for="mensagem" class="form-label">Mensagem</label>
+          <textarea id="mensagem" class="form-control" rows="5"></textarea>
+        </div>
+        <div class="col-12">
+          <button type="submit" class="btn btn-danger">Enviar</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="bg-black text-center text-light p-4 mt-5 border-top border-danger">
+    <p>&copy; 2025 Rock Store - Todos os direitos reservados</p>
+  </footer>
+</body>
+</html>
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+h1, h2, h3 {
+  font-family: 'Impact', sans-serif;
+  letter-spacing: 1px;
+}
+
+a.nav-link {
+  font-weight: bold;
+}
+
+a.nav-link:focus,
+a.nav-link:hover {
+  background-color: #ff0000;
+  color: #fff !important;
+  border-radius: 5px;
+  outline: 2px solid yellow;
+}
+
+button:focus {
+  outline: 2px solid yellow;
+  outline-offset: 2px;
+}
+
+.card {
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
